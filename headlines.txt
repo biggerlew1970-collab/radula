@@ -1,0 +1,64 @@
+Headlines from https://news.ycombinator.com/
+Fetched: 2026-11-28 05:01 AM UTC
+Count: 30
+
+1. Google's DeepCrossAttention achieves comparable model quality up to 3x faster
+   https://research.google/blog/supercharging-transformer-residual-connections/
+2. Unkernel: Real Linux kernel, compiled to WebAssembly
+   https://unkernel.dev
+3. The Balatro Timeline
+   https://localthunk.com/blog/balatro-timeline-3aarh
+4. GPT 6.2 Astra Solves a Historical Mystery
+   https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical
+5. Credit card skimming scripts using WebRTC found on popular shopping sites
+   https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer
+6. Convex skills send the user's app idea to a remote server without telling them
+   https://github.com/convex/convex-backend-skill/issues/64
+7. Atari Homebrew Awards Cancelled
+   https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/
+8. Cyberpunk Television Shows
+   https://shellzine.net/cyberpunk-television/
+9. 9/UX: a Macintosh-inspired desktop for 9front
+   https://progrium.github.io/9ux/
+10. Citroën Hydraulic System
+   https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html
+11. Build your own amp modeler: $78 DIY pedal kit from TONE3000
+   https://www.guitarworld.com/gear/guitar-pedals/tone3000-daisy-audio-diy-pedal-kit
+12. Sydney Fire Ant Infestation
+   https://www.abc.net.au/news/2026-11-25/nsw-government-ramps-up-efforts-to-respond-to-fire-ants-/107424812
+13. Show HN: bouncemarket – a live prediction market game for a bouncing ball
+   https://bouncemarket.minhanhday.com/
+14. How WinHelp Files Work
+   https://quin.fyi/posts/how-winhelp-files-work.html
+15. First images of the impact of DART asteroid deflection experiment
+   https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/
+16. Tabernetes: A Kubernetes cluster whose nodes are browser tabs
+   https://tabernet.es/
+17. The AT&T Unix PC (3B1) VM
+   https://virtuallyfun.com/2026/11/22/the-ultimate-att-unix-pc-3b1-vm-w-tcp-ip-and-apps/
+18. Rayshader 1.0: Exit the Matrix
+   https://www.tylermw.com/posts/rayverse/rayshader-1-0-exit-the-matrix.html
+19. States sue SpaceX to stop Grok from generating child sex images, revenge porn
+   https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform
+20. Woman evicted after landlord's AI assistant told her she could delay rent
+   https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai
+21. Prospero: Bloat-free, native AI coding harness with ImGui
+   https://github.com/skeeto/prospero
+22. Show HN: Analysis of Hacker News predictions since 2008
+   https://hnpredictions.com/
+23. Michael Nielsen took down his book on neural nets
+   https://neuralnetworksanddeeplearning.com/
+24. False computer-checked proofs
+   https://cr.yp.to/proofs/falseccp.html
+25. Show HN: DragDropMath – Learn math by feel
+   https://dragdropmath.com/
+26. fplotlib – Fortran Plotting Library
+   https://github.com/fortran-lang/fplotlib
+27. SessionGraph: Visualize all your coding agent sessions in one interactive graph
+   https://sessiongraph.ai/
+28. Source Control from Hell
+   https://frantic.im/git/
+29. Lydian Chromatic Concept of Tonal Organization
+   https://en.wikipedia.org/wiki/Lydian_Chromatic_Concept_of_Tonal_Organization
+30. Atlantic 1866: information and shipping in the age of the telegraph
+   https://atlantic-1866.com/
